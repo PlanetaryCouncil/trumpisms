@@ -119,6 +119,34 @@
   .slug a { color: var(--ink-faint); text-decoration: none; border-bottom: 1px solid var(--rule); }
   .slug a:hover { color: var(--ink); border-bottom-color: var(--ink); }
 
+  /* Label-style kicker: the register as a dose of the record. */
+  .rx {
+    align-self: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    border: 1.5px solid var(--undo);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    line-height: 1.4;
+  }
+
+  .rx-name {
+    background: var(--undo);
+    color: var(--panel);
+    font-weight: 600;
+    padding: 5px 10px;
+  }
+
+  .rx-name::before { content: "℞ "; font-weight: 400; }
+
+  .rx-use {
+    color: var(--undo);
+    padding: 5px 10px;
+  }
+
   h1 {
     font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
     font-weight: 800;
@@ -650,6 +678,7 @@
       <span>Last entry <span id="slug-last">&mdash;</span></span>
       <span>Scores assigned by AI</span>
     </div>
+    <p class="rx"><span class="rx-name">Trump Derangement Syndrome Antidote</span><span class="rx-use">helps you think clearly</span></p>
     <h1>The Trumpisms Register
       <span>A running record of the renamings, annexations and acquisitions &mdash; scored, because the news cycle won't remember them.</span>
     </h1>
