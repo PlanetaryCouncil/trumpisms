@@ -21,11 +21,17 @@ Discussion and re-scoring: https://t.me/planetarycouncil
   src: [{ label: "…", url: "https://…" }],  // optional; renders as ↗ links under the note
   shot: { file: "shots/NNN-slug.webp", w: 1170, h: 1502,   // optional; the original post as captured
           alt: "…", caption: "…" },                      // image lives in shots/, links to full size
+  embed: [{ kind: "youtube" | "x" | "truth", id: "…", caption: "…", h: 440 }],
+                             // optional; the original video or post, playing in place.
+                             // id = YouTube video id / X status id / Truth Social post id.
+                             // h overrides the frame height for a short or long post.
   serious: 0,                // 0 = riff at a rally,        10 = signed, staffed, funded
   satire:  0,                // 0 = ordinary politics,      10 = indistinguishable from parody
   undo:    0                 // 0 = reversed by memo,       10 = irreversible
 }
 ```
+
+When the maintainer supplies an original — a video, a post, a screenshot — it goes on the entry itself (`embed` / `shot`), not only in `src`. The point of the register is the evidence in front of you.
 
 `signed`/`built`/`executed` group under the "Acted on" filter; `stated`/`floated` under
 "Said aloud"; `observed`/`unverified` under "Just him".

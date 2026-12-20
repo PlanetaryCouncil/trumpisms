@@ -417,6 +417,29 @@
     color: var(--ink-faint);
   }
 
+  .body .embed { margin: 14px 0 0; max-width: 380px; }
+
+  .body .embed iframe {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--rule);
+    background: var(--panel-alt);
+  }
+
+  .body .embed.vertical { max-width: 300px; }
+  .body .embed.vertical iframe { aspect-ratio: 9 / 16; height: auto; }
+  .body .embed.post-x iframe { height: 600px; }
+  .body .embed.post-truth iframe { height: 440px; }
+
+  .body .embed figcaption {
+    margin-top: 6px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: .03em;
+    line-height: 1.5;
+    color: var(--ink-faint);
+  }
+
   .body .src {
     margin-top: 10px;
     display: flex;
@@ -752,6 +775,9 @@
         { label: "ArcticToday — PM: no ownership", url: "https://www.arctictoday.com/trump-says-greenland-is-now-ours-forever-pm-says-deal-gives-us-no-ownership/" },
         { label: "Yahoo News — the G20 claim", url: "https://www.yahoo.com/news/us/articles/donald-trump-says-greenland-now-091735572.html" }
       ],
+      embed: [
+        { kind: "youtube", id: "emW-iI7kPIQ", caption: "The remark at the G20 close, via First Alert 6 (WOWT)." }
+      ],
       shot: {
         file: "shots/026-nielsen-reply.webp", w: 1290, h: 808,
         alt: "Screenshot of Greenland Prime Minister Jens-Frederik Nielsen's Facebook post, shown in Facebook's English translation: “Greenland does not belong to the United States. Not now or forever. President Trump has once again spoken that our country is something that can be taken over and owned. You can't and it will never happen.” He writes that the agreement with the USA and Denmark is about security and cooperation and contains “NOTHING about ownership or control. N O T H I N G.”, that Greenland is not going to be American just because he says so, and ends: “Our land is ours. We decide our own future. That's how it is now. And that's how it is forever.”",
@@ -764,6 +790,9 @@
       title: "Vetoing the Epstein bill — “patently UNCONSTITUTIONAL”",
       desc: "Minutes before the deadline, a veto of the Epstein Files Transparency Act II, which would let Epstein's victims, members of Congress and state attorneys general sue the Justice Department to enforce the 2025 disclosure law. The House had passed it 419–4. The White House posted the veto message as a quote card: the bill violates the Supremacy Clause, Due Process and the Separation of Powers, and he could not approve it because of his oath, “as I have truthfully and accurately stated in my Oath of Office during both of my Inaugurations.”",
       note: "The House overrode the veto the next day, 415–5, with the Speaker who had called the bill “bad” voting to override; the Senate has said it will vote “as soon as we can.” The message adds that he would have “no problem signing a Constitutional, appropriate, and proper Bill.” Under the post, a reader-added note restated the 419–4 vote.",
+      embed: [
+        { kind: "x", id: "2133585517983703493", caption: "The post, live from X." }
+      ],
       src: [
         { label: "@WhiteHouse — the veto card", url: "https://x.com/WhiteHouse/status/2133585517983703493" },
         { label: "Axios — the veto", url: "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto" },
@@ -782,6 +811,9 @@
       title: "Jensen Huang, fist raised — holding a red bra",
       desc: "Posted to Truth Social without comment: the Butler, Pennsylvania photograph of July 2024 with Nvidia's Jensen Huang in the president's place — face bloodied, Secret Service around him, an Nvidia flag where the American flag flew, and a red bra in the raised fist. It went up the day Nvidia's board unanimously reinstated Huang as CEO, eleven days after he resigned over an affair with a woman US intelligence suspected of spying for China.",
       note: "The president had publicly urged the board to rehire him, then claimed his “intervention was very important” and called the reversal “an absolutely GREAT decision.” The meme's source is the most famous image of his own life, from the rally where a volunteer firefighter in the crowd, Corey Comperatore, was killed shielding his family. Whether there was ever a spy is disputed; Beijing called the claim a smear.",
+      embed: [
+        { kind: "truth", id: "117666713950631493", caption: "The post, live from Truth Social." }
+      ],
       src: [
         { label: "truthsocial.com — the post", url: "https://truthsocial.com/@realDonaldTrump/posts/117666713950631493" },
         { label: "Yahoo Finance — the meme", url: "https://uk.finance.yahoo.com/news/trump-posts-photoshop-jensen-huang-180237742.html" },
@@ -882,6 +914,9 @@
       title: "Day-trading the Oval Office",
       desc: "An AI-generated image of the president at a bank of trading monitors behind the Resolute Desk — “BOUGHT: INTEL $20” beside “NOW $95” — captioned: “I've made Hundreds of Billions of Dollars on Stocks, and many other type Holdings, for the U.S.A., not myself, and all I do is get criticized.”",
       note: "One of dozens of AI images posted across more than ten hours of the same Sunday that produced the New Mexico map (№ 016) and the Moon (№ 017). Something real sits under it: the administration took a 10% stake in Intel in August 2025, now worth over $50bn. But the largest gain documented on the government's books is roughly $33bn, on paper — an order of magnitude short of the boast.",
+      embed: [
+        { kind: "truth", id: "117225700476536773", h: 640, caption: "The post, 6 Sep 2026." }
+      ],
       src: [
         { label: "CNBC — 7 Sep 2026", url: "https://www.cnbc.com/2026/09/07/trump-truth-social-ai-images-posting-spree.html" },
         { label: "truthsocial.com — the post", url: "https://truthsocial.com/@realDonaldTrump/posts/117225700476536773" }
@@ -904,6 +939,9 @@
       title: "New Mexico becomes “New America”",
       desc: "A map of the state posted to Truth Social with “Mexico” struck through in red and “America” written under it, amplified within the hour by the White House's own account. No order, no mechanism, no announced effort.",
       note: "It began as a joke about itself. On 1 September a satirical account invented an executive order renaming the state; the fake went viral, was debunked, and five days later the president posted the map for real. A president cannot rename a state — that runs through the state and Congress. The governor: “New Mexico's name isn't up for debate.”",
+      embed: [
+        { kind: "x", id: "2096657477928448250", caption: "@WhiteHouse amplifies the map." }
+      ],
       src: [
         { label: "CNN — 6 Sep 2026", url: "https://www.cnn.com/2026/09/06/politics/trump-map-renames-new-mexico-as-new-america" },
         { label: "The Hill — on the hoax that preceded it", url: "https://thehill.com/homenews/administration/6074249-trump-posts-map-labeling-new-mexico-as-new-america-after-online-hoax/" },
@@ -917,6 +955,10 @@
       title: "The Strait of Hormuz becomes the “Trump Strait”",
       desc: "“Now that we have it under U.S.A. control, should we change the name Hormuz Strait to TRUMP STRAIT??? Like America itself, it would be ‘hotter’ than ever before!” The White House rapid-response account carried the post; an hour later the White House itself published a map of the Gulf with the waterway already relabelled, captioned “It's got a nice ring to it.”",
       note: "The strait is bounded by Iran and Oman and is nowhere near the United States; no mechanism for the change has been named. Five months earlier the same account demanded Tehran “open the Fuckin' Strait” (№ 012). The Lake America order was signed six days ago.",
+      embed: [
+        { kind: "x", id: "2095171190994186345", caption: "@RapidResponse47 carries the post." },
+        { kind: "x", id: "2095188498345083028", caption: "@WhiteHouse, one hour later: the map." }
+      ],
       src: [
         { label: "CNBC — 2 Sep 2026", url: "https://www.cnbc.com/2026/09/02/trump-hormuz-strait-ontario-iran.html" },
         { label: "The Hill — on the claim of control", url: "https://thehill.com/homenews/administration/6066413-trump-claims-hormuz-control/" },
@@ -930,6 +972,9 @@
       title: "“Power Plant Day, and Bridge Day” in Iran",
       desc: "Posted 5 April 2026, three days after US missiles hit the unfinished B1 bridge at Karaj: Tuesday would be “Power Plant Day, and Bridge Day, all wrapped up in one, in Iran,” with Tehran told to “open the Fuckin' Strait” or be “living in Hell.” It closed, above the presidential signature, with “Praise be to Allah.”",
       note: "The Karaj strike of 2 April was a double tap — the second missile arriving after first responders. Eight civilians died, 95 were wounded; they had gathered under the bridge for Sizdah Be-dar, the last day of the Persian New Year. The post promises more of it.",
+      embed: [
+        { kind: "truth", id: "116351998782539414", h: 215, caption: "The post, 5 Apr 2026." }
+      ],
       src: [
         { label: "truthsocial.com — the post", url: "https://truthsocial.com/@realDonaldTrump/posts/116351998782539414" },
         { label: "2026 Karaj B1 bridge attack", url: "https://en.wikipedia.org/wiki/2026_Karaj_B1_bridge_attack" }
@@ -1066,6 +1111,24 @@
       </div>`;
   };
 
+  // The originals themselves, played in place. Each kind is an iframe the platform
+  // serves for embedding; no third-party script runs on this page.
+  const EMBED = {
+    youtube: x => ({ src: `https://www.youtube-nocookie.com/embed/${x.id}?rel=0`, cls: "vertical", title: "YouTube video" }),
+    x:       x => ({ src: `https://platform.twitter.com/embed/Tweet.html?id=${x.id}&dnt=true`, cls: "post-x", title: "Post on X" }),
+    truth:   x => ({ src: `https://truthsocial.com/@realDonaldTrump/${x.id}/embed`, cls: "post-truth", title: "Post on Truth Social" })
+  };
+
+  function embedHTML(x) {
+    const m = EMBED[x.kind](x);
+    return `<figure class="embed ${m.cls}">
+        <iframe src="${m.src}" title="${esc(x.caption || m.title)}" loading="lazy" allowfullscreen
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"${x.h ? ` style="height:${x.h}px"` : ""}></iframe>
+        ${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ""}
+      </figure>`;
+  }
+
   function rowHTML(e, axes) {
     return `
       <article class="entry">
@@ -1078,6 +1141,7 @@
           <h2>${esc(e.title)}</h2>
           <p>${esc(e.desc)}</p>
           <p class="aside">${esc(e.note)}</p>
+          ${(e.embed || []).map(embedHTML).join("")}
           ${e.shot ? `<figure class="shot">
             <a href="${e.shot.file}" target="_blank" rel="noopener"><img src="${e.shot.file}" width="${e.shot.w}" height="${e.shot.h}" alt="${e.shot.alt.replace(/"/g, "&quot;")}" loading="lazy" decoding="async"></a>
             <figcaption>${esc(e.shot.caption)}</figcaption>
